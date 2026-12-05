@@ -36,22 +36,22 @@
   "dependencies": {
     "easy-table": "^1.2.0",
     "rc": "^1.2.8",
-    "stream-json": "^3.8.0"
+    "stream-json": "^3.9.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-angular": "^21.2.4",
-    "commit-and-tag-version": "^13.3.0",
+    "@biomejs/biome": "^2.6.9",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-angular": "^21.3.0",
+    "commit-and-tag-version": "^13.5.0",
     "eslint-plugin-security": "^4.2.1",
     "globals": "^17.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "sinon": "^22.1.0",
     "streamtest": "^4.0.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "lint-staged": {
     "**/*": "npx @biomejs/biome check --write ."
