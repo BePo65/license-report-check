@@ -51,7 +51,7 @@
     "streamtest": "^4.0.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "lint-staged": {
     "**/*": "npx @biomejs/biome check --write ."
